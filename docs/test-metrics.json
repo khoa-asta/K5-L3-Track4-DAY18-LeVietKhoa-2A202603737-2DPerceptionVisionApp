@@ -1,0 +1,40 @@
+{
+  "split": "test",
+  "images_in_split": 114,
+  "images_used": 113,
+  "images_rejected_corrupt_annotation": 1,
+  "instances_used": 74,
+  "precision": 0.624963747515254,
+  "recall": 0.49102564102564106,
+  "mAP50": 0.5664610761595741,
+  "mAP50_95": 0.3677994481286807,
+  "classes": {
+    "ballpen": {
+      "images": 17,
+      "instances": 26,
+      "precision": 0.58,
+      "recall": 0.423,
+      "mAP50": 0.462,
+      "mAP50_95": 0.291
+    },
+    "notebook": {
+      "images": 17,
+      "instances": 20,
+      "precision": 0.784,
+      "recall": 0.55,
+      "mAP50": 0.735,
+      "mAP50_95": 0.496
+    },
+    "eraser": {
+      "images": 27,
+      "instances": 28,
+      "precision": 0.511,
+      "recall": 0.5,
+      "mAP50": 0.503,
+      "mAP50_95": 0.317
+    }
+  },
+  "evaluation_device": "CPU",
+  "image_size": 640,
+  "annotation_note": "Ultralytics rejected one test image due to mixed segmentation and detection rows; segment rows were ignored for detection."
+}

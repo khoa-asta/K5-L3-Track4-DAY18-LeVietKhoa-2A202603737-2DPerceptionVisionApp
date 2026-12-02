@@ -1,0 +1,44 @@
+[
+  {
+    "image": "21i2279_Ballpoint-13-_jpg.rf.475c800c4fab4226e8c6d3b49cc90e01.jpg",
+    "gt_counts": [
+      1,
+      0,
+      0
+    ],
+    "pred_counts": [
+      0,
+      0,
+      0
+    ],
+    "visual": "error_01.jpg"
+  },
+  {
+    "image": "21i2279_Ballpoint-21-_jpg.rf.df9a65c5427c80ce5446d59c67d083cd.jpg",
+    "gt_counts": [
+      1,
+      0,
+      0
+    ],
+    "pred_counts": [
+      0,
+      0,
+      0
+    ],
+    "visual": "error_02.jpg"
+  },
+  {
+    "image": "21i2279_Eraser-17-_jpg.rf.d68266be1c5fccef4a3b18c726e0cede.jpg",
+    "gt_counts": [
+      0,
+      0,
+      1
+    ],
+    "pred_counts": [
+      0,
+      0,
+      0
+    ],
+    "visual": "error_03.jpg"
+  }
+]
